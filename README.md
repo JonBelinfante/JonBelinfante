@@ -2,7 +2,7 @@
 
 My Public Repos are for teaching aids and tools that add value to modern software engineering. More to follow.
 
-**New: [markdown-utilities](https://github.com/JonBelinfante/markdown-utilities)** adds or refreshes a table of contents in a Markdown file. It needs only the Python standard library. Version 1.0.0 comes as a single file with a checksum you can verify, and as a Claude Code plugin. Feedback is welcome in Issues and Discussions. Changes are not accepted, but you are welcome to clone and fork it.
+**New: [markdown-utilities](https://github.com/JonBelinfante/markdown-utilities)** adds or refreshes a table of contents in a Markdown file. It needs only the Python standard library. Version 1.1.0 comes as a single file with a checksum you can verify, and as a Claude Code plugin. Feedback is welcome in Issues and Discussions. Changes are not accepted, but you are welcome to clone and fork it.
 
 **[python_code_coverage_check](https://github.com/JonBelinfante/python_code_coverage_check)** (covtrace) checks line and branch coverage of Python code that is tested with `unittest`. It needs only the standard library, and it gives the same report for the same code and tests. Version 1.2.0 comes as a single file with a checksum you can verify, and as a Claude Code plugin. Feedback is welcome in Issues and Discussions. Changes are not accepted, but you are welcome to clone and fork it.
 
