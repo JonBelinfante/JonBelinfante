@@ -6,7 +6,7 @@ I build tools and teaching aids that make modern software engineering more repea
 
 ### [deterministic-standards-checker](https://github.com/JonBelinfante/deterministic-standards-checker)
 
-**Version:** Bash, Docker Compose and Dockerfile checkers 1.1.0. Python checker 1.1.0. [README](https://github.com/JonBelinfante/deterministic-standards-checker/blob/main/README.md)
+**Version:** Bash, Docker Compose and Dockerfile checkers 1.1.0. Python checker 1.2.0. [README](https://github.com/JonBelinfante/deterministic-standards-checker/blob/main/README.md)
 
 **What it does.** Four checkers judge whether Bash scripts, Docker Compose files, Dockerfiles and Python files are written to a house standard. There are 454 rules. Each failure names the rule behind it and says how to fix it. A checker never runs the code it reads.
 
